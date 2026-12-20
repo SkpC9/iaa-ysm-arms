@@ -1,0 +1,12 @@
+# Local build outputs and release archives
+/iaa-ysm-arms/build/
+/iaa-ysm-arms/dist/
+/*.zip
+
+# Local packaging helper (not part of the public source tree)
+/iaa-ysm-arms/scripts/package.ps1
+
+# IDE files
+/.idea/
+/.vscode/
+*.iml

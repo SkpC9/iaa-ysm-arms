@@ -1,0 +1,4 @@
+{
+  "iaa_ysm_arms.configuration.useYsmArms": "Use YSM arms on IAA guns",
+  "iaa_ysm_arms.configuration.useYsmArms.tooltip": "ON: replace IAA's vanilla-skin first-person arms with the current YSM model's arm geometry. OFF: keep IAA's original arms. The change takes effect immediately and does not require a restart."
+}

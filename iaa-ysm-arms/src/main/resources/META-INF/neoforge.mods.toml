@@ -1,0 +1,58 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "iaa_ysm_arms"
+version = "1.0.0"
+displayName = "IAA x YSM: YSM Arm Geometry on IAA Guns"
+authors = "DSH"
+description = '''Keeps the installed IAA x YSM compatibility mod and replaces Iron's Artifice's vanilla-skin arms inside its gun model with YSM's LeftArm/RightArm geometry, driven by IAA's existing arm-bone transforms. Gun body, attachments, muzzle flash, recoil, and third-person rendering are left untouched.'''
+
+[[mixins]]
+config = "iaa_ysm_arms.mixins.json"
+
+[[dependencies.iaa_ysm_arms]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,21.2.0)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.iaa_ysm_arms]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.21.2)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.iaa_ysm_arms]]
+modId = "irons_artifice"
+type = "required"
+versionRange = "[1.21.1-1.2.0,)"
+ordering = "AFTER"
+side = "CLIENT"
+
+[[dependencies.iaa_ysm_arms]]
+modId = "iaa_ysm_compat"
+type = "required"
+versionRange = "[1.0.2,)"
+ordering = "AFTER"
+side = "CLIENT"
+
+[[dependencies.iaa_ysm_arms]]
+# YSM's internal class/method/field names are obfuscated and not a public API.
+# This build is verified only against this exact YSM version; a newer build
+# needs its obfuscated mapping checked and adapted before widening this range.
+modId = "yes_steve_model"
+type = "required"
+versionRange = "[2.6.5-neoforge+mc1.21.1]"
+ordering = "AFTER"
+side = "CLIENT"
+
+[[dependencies.iaa_ysm_arms]]
+modId = "geckolib"
+type = "required"
+versionRange = "[4.9.6,5.0.0)"
+ordering = "AFTER"
+side = "CLIENT"

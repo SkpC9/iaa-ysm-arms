@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "com.dsh.iaaysmarms.mixin",
+  "plugin": "com.dsh.iaaysmarms.mixin.IaaArmMixinPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "GunInHandRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

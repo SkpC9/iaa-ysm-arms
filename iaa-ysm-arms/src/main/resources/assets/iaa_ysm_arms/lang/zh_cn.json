@@ -1,0 +1,4 @@
+{
+  "iaa_ysm_arms.configuration.useYsmArms": "IAA 枪械使用 YSM 手臂",
+  "iaa_ysm_arms.configuration.useYsmArms.tooltip": "开启：用当前 YSM 模型的手臂网格替换 IAA 自绘的原版皮肤手臂。关闭：保留 IAA 原版手臂。修改后立即生效，无需重启游戏。"
+}
